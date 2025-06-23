@@ -15,7 +15,7 @@ module.exports = async (ctx) => {
   ];
   if (isAdmin) {
     buttons.push([
-      Markup.button.callback(ctx.i18n.t('menu_delete'), 'delete_item'),
+      // Markup.button.callback(ctx.i18n.t('menu_delete'), 'delete_item'),
       Markup.button.callback(ctx.i18n.t('menu_users'), 'users')
     ]);
   }
